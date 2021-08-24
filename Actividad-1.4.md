@@ -3,4 +3,4 @@ Ejecutar el código de integral definida por método del trapecio (paralelizado)
 
 
 El código se encuentra como integral_thread.c
-![Tabla threads vs tiempo](https://photos.app.goo.gl/r1cuKNCNJygQmRUD9)
+![](https://github.com/JuveMercado/Multiprocesadores/blob/main/threads%20vs%20tiempo.jpg)
