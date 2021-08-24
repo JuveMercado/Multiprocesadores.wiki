@@ -3,9 +3,10 @@ Ejecutar el código de integral definida por método del trapecio (paralelizado)
 
 
 El código se encuentra como integral_thread.c
-![\n](https://github.com/JuveMercado/Multiprocesadores/blob/main/threads%20vs%20tiempo.jpg)
+![](https://github.com/JuveMercado/Multiprocesadores/blob/main/threads%20vs%20tiempo.jpg)
 
 Código 
+
 #include<stdio.h>
 #include<omp.h>
 static long num_pasos = 100000000;
