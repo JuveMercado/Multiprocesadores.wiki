@@ -5,11 +5,10 @@ Desarrollar el código de paralelización para resolver de forma numérica ∫21
 
 Gracias a la gráfica pudimos concluir que el uso más óptimo de threads sería de 35, ya que después de eso no encontramos alguna mejoría en cuanto al tiempo en que se ejecuta la tarea.
 
+Código
 
 #include <stdio.h>
-
 #include <omp.h>
-
 static long num_paso = 10000000; 
 double paso;
 #define NUM_THREADS 40
