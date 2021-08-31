@@ -5,7 +5,7 @@ Desarrollar el código de paralelización para resolver de forma numérica ∫21
 
 Gracias a la gráfica pudimos concluir que el uso más óptimo de threads sería de 35, ya que después de eso no encontramos alguna mejoría en cuanto al tiempo en que se ejecuta la tarea.
 
-...
+
 #include <stdio.h>
 
 #include <omp.h>
@@ -43,4 +43,3 @@ void main(int argc, char const *argv[])
 	//printf("Area %lf\n", pi);
 	printf("%lf\n", (end - start));
 }
-...
