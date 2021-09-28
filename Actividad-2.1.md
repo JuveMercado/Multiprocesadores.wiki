@@ -10,3 +10,10 @@ Para obtener los histogramas se utilizó la imagen de nombre img.bmp, que se enc
 
 De esta imagen pudieron obtenerse los siguientes 3 histogramas en RGB:
 ![](https://github.com/JuveMercado/Multiprocesadores/blob/main/Actividad%202_1/Histogramas%20RGB/histograma_Red.jpg)
+![](https://github.com/JuveMercado/Multiprocesadores/blob/main/Actividad%202_1/Histogramas%20RGB/histograma_Green.jpg)
+![](https://github.com/JuveMercado/Multiprocesadores/blob/main/Actividad%202_1/Histogramas%20RGB/histograma_Blue.jpg)
+
+Se realizó la transformación de la imagen a escala de grises, con la que se obtuvieron como resultado los siguientes 3 histogramas:
+![](https://github.com/JuveMercado/Multiprocesadores/blob/main/Actividad%202_1/Histogramas%20B%26W/Histograma_red_BW.jpg)
+![](https://github.com/JuveMercado/Multiprocesadores/blob/main/Actividad%202_1/Histogramas%20B%26W/Histograma_Green_BW.jpg)
+![](https://github.com/JuveMercado/Multiprocesadores/blob/main/Actividad%202_1/Histogramas%20B%26W/Histograma_Blue_BW.jpg)
