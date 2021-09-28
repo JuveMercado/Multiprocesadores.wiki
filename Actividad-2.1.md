@@ -5,3 +5,8 @@ https://es.wikipedia.org/wiki/Windows_bitmap
 
 Realizar su entrega a través de un reporte en gtihub
 
+Para obtener los histogramas se utilizó la imagen de nombre img.bmp, que se encuentra en la carpeta de la Actividad. 
+![](https://raw.githubusercontent.com/JuveMercado/Multiprocesadores/main/Actividad%202_1/img.bmp)
+
+De esta imagen pudieron obtenerse los siguientes 3 histogramas en RGB:
+![](https://github.com/JuveMercado/Multiprocesadores/blob/main/Actividad%202_1/Histogramas%20RGB/histograma_Red.jpg)
